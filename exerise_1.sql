@@ -54,3 +54,16 @@ INSERT INTO customers (full_name, email, phone) VALUES
 ('Phạm Văn C', 'phamvanc@gmail.com', '0923456789'),
 ('Nguyễn Thị D', 'nguyenthid@gmail.com', '0934567890'),
 ('Hoàng Văn E', 'hoangvane@gmail.com', '0945678901');
+-- 27/04/2026 
+SELECT * FROM books
+WHERE category ='Trinh thám ' AND price<100000;
+SELECT * FROM customers
+WHERE email LIKE '%@gmail.com';
+SELECT * FROM books 
+ORDER BY price DESC;
+LIMIT 3;
+UPDATE books
+set price=price*0.9
+WHERE publish_year<2020;
+
+SELECT * FROM books WHERE publish_year<2020;
